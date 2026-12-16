@@ -1,0 +1,29 @@
+{
+  "brand": "Kana Simply Handmade",
+  "products": [
+    {
+      "title": "Thyme/Zaatar Mix (Bag) \u2013 Simply Handmade",
+      "url": "https://madebynaturelb.com/shop/zaatar-with-sesame-seeds-and-sumac-bag-simply-handmade/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/ThymeZaatar-Mix-Bag-Simply-Handmade-scaled.jpeg",
+      "price": "20.00",
+      "file": "zaatar-with-sesame-seeds-and-sumac-bag-simply-handmade.jpeg"
+    },
+    {
+      "title": "Crackers Thyme/Zaatar (Box) \u2013 Simply Handmade",
+      "url": "https://madebynaturelb.com/shop/crackers-thyme-zaatar-bag-simply-handmade/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/Crackers-ThymeZaatar-Box-Simply-Handmade-scaled.jpeg",
+      "price": "1.50",
+      "file": "crackers-thyme-zaatar-bag-simply-handmade.jpeg"
+    },
+    {
+      "title": "Crackers Cumin (Box) \u2013 Simply Handmade",
+      "url": "https://madebynaturelb.com/shop/crackers-cumin-bag-simply-handmade/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/Crackers-Cumin-Box-Simply-Handmade-scaled.jpeg",
+      "price": "1.00",
+      "file": "crackers-cumin-bag-simply-handmade.jpeg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=kana-simply-handmade"
+}
