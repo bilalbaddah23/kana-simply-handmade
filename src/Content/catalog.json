@@ -1,29 +1,71 @@
 {
   "brand": "Kana Simply Handmade",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=kana-simply-handmade",
+  "category": "Zaatar and crackers",
+  "tagline": "The crunch of cumin",
+  "intro": "Choose between cumin and zaatar crackers, or take home a bag of thyme mix for your own baking.",
+  "about": "Kana Simply Handmade offers herbs and spices and crackers, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/zaatar-with-sesame-seeds-and-sumac-bag-simply-handmade.jpeg",
+  "story": "/images/crackers-thyme-zaatar-bag-simply-handmade.jpeg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Thyme/Zaatar Mix (Bag) \u2013 Simply Handmade",
-      "url": "https://madebynaturelb.com/shop/zaatar-with-sesame-seeds-and-sumac-bag-simply-handmade/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/07/ThymeZaatar-Mix-Bag-Simply-Handmade-scaled.jpeg",
-      "price": "20.00",
-      "file": "zaatar-with-sesame-seeds-and-sumac-bag-simply-handmade.jpeg"
+      "id": "thyme-zaatar-mix-bag",
+      "name": "Thyme/Zaatar Mix (Bag)",
+      "collection": "Herbs and spices",
+      "audience": "Discover",
+      "family": "",
+      "description": "Thyme/Zaatar Mix (Bag), from Kana Simply Handmade. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 20.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/zaatar-with-sesame-seeds-and-sumac-bag-simply-handmade.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/zaatar-with-sesame-seeds-and-sumac-bag-simply-handmade/"
     },
     {
-      "title": "Crackers Thyme/Zaatar (Box) \u2013 Simply Handmade",
-      "url": "https://madebynaturelb.com/shop/crackers-thyme-zaatar-bag-simply-handmade/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/Crackers-ThymeZaatar-Box-Simply-Handmade-scaled.jpeg",
-      "price": "1.50",
-      "file": "crackers-thyme-zaatar-bag-simply-handmade.jpeg"
+      "id": "crackers-thyme-zaatar-box",
+      "name": "Crackers Thyme/Zaatar (Box)",
+      "collection": "Crackers",
+      "audience": "Discover",
+      "family": "",
+      "description": "Crackers Thyme/Zaatar (Box), from Kana Simply Handmade. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 1.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/crackers-thyme-zaatar-bag-simply-handmade.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/crackers-thyme-zaatar-bag-simply-handmade/"
     },
     {
-      "title": "Crackers Cumin (Box) \u2013 Simply Handmade",
-      "url": "https://madebynaturelb.com/shop/crackers-cumin-bag-simply-handmade/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/Crackers-Cumin-Box-Simply-Handmade-scaled.jpeg",
-      "price": "1.00",
-      "file": "crackers-cumin-bag-simply-handmade.jpeg"
+      "id": "crackers-cumin-box",
+      "name": "Crackers Cumin (Box)",
+      "collection": "Crackers",
+      "audience": "Discover",
+      "family": "",
+      "description": "Crackers Cumin (Box), from Kana Simply Handmade. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 1.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/crackers-cumin-bag-simply-handmade.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/crackers-cumin-bag-simply-handmade/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=kana-simply-handmade"
+  "services": [],
+  "branches": []
 }
